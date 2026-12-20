@@ -13,25 +13,18 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
  PROCEDURE:
 STEP 1:
 1. Draw a circle of 16mm and 36mm from the centre of 28mm.
-2. <img width="1920" height="1080" alt="Screenshot 2026-11-18 195320" src="https://github.com/user-attachments/assets/9667344b-7f8c-40f9-ba0c-4c21dd62823c" />
-3. Mirror that circle on the other side.
-4. <img width="1920" height="1080" alt="Screenshot 2026-11-18 195702" src="https://github.com/user-attachments/assets/1a1a3386-e07f-4d6c-9010-5e3cfe2c643c" />
+2. Mirror that circle on the other side.
 
 Step 2:
 1. Draw line above and below the circles and tangent it to the circle and trim the unwanted parts.
-2. <img width="1920" height="1080" alt="Screenshot 2026-11-18 195836" src="https://github.com/user-attachments/assets/71e07ca7-9119-4c05-93be-30863d94fd80" />
-3. Extrude it.
-4.  <img width="1920" height="1080" alt="Screenshot 2026-11-18 200548" src="https://github.com/user-attachments/assets/42efb431-d5e4-4913-a58b-bd6cd3d8a147" />
 
+2. Extrude it.
 
 Step 3:
 1. Then draw a 2 point rectangle of height 10mm and breath 20mm.
-2. <img width="1920" height="1080" alt="Screenshot 2026-11-18 200914" src="https://github.com/user-attachments/assets/f9b4457a-7ce6-4861-ae53-2d9e5ac5dfab" />
-3. Then extrude it.
-4. Then draw circles above it from the centre of 20mm and 30mm and draw two line near the circle and tangent it and cut the unwanted parts.
-5. <img width="1920" height="1080" alt="Screenshot 2026-11-18 201116" src="https://github.com/user-attachments/assets/e016fba2-2720-496c-83bf-b78332e8d99d" />
-6. Now extrude the new part which is drawn now upto -10mm.
-7. <img width="1920" height="1080" alt="Screenshot 2026-11-18 201225" src="https://github.com/user-attachments/assets/dddac89e-a09a-44ad-be92-8795058f0bf8" />
+2. Then extrude it.
+3. Then draw circles above it from the centre of 20mm and 30mm and draw two line near the circle and tangent it and cut the unwanted parts.
+4. Now extrude the new part which is drawn now upto -10mm.
 
 
 
