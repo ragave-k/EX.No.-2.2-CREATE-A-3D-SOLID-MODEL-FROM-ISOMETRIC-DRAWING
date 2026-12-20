@@ -17,7 +17,6 @@ STEP 1:
 
 Step 2:
 1. Draw line above and below the circles and tangent it to the circle and trim the unwanted parts.
-
 2. Extrude it.
 
 Step 3:
@@ -25,8 +24,6 @@ Step 3:
 2. Then extrude it.
 3. Then draw circles above it from the centre of 20mm and 30mm and draw two line near the circle and tangent it and cut the unwanted parts.
 4. Now extrude the new part which is drawn now upto -10mm.
-
-
 
 Step 4:
 1. Now go to the orgins and select YZ line to sketch.
