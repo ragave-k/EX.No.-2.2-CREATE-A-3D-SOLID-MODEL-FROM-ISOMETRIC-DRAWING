@@ -41,7 +41,7 @@ Step 5:
 
 
 
-##OUTPUT:
+OUTPUT:
 
 <img width="833" height="635" alt="Screenshot 2026-11-30 213229" src="https://github.com/user-attachments/assets/c914ce1a-8db9-4ff6-b6a6-f23fb17ae543" />
 
